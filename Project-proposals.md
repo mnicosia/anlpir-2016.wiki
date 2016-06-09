@@ -19,3 +19,5 @@ Please write your name, your email and the three project names that you would li
 [Kateryna Tymoshenko](https://github.com/mnicosia/anlpir-2016/tree/master/projects/kateryna-tymoshenko.pdf) (k.tymoshenko@gmail.com)
 
 [Antonio Uva](https://github.com/mnicosia/anlpir-2016/tree/master/projects/antonio-uva.pdf) (antonio.uva@unitn.it)
+
+[Guido Vetere](https://github.com/mnicosia/anlpir-2016/wiki/Project-proposals) (gvetere@it.ibm.com)
