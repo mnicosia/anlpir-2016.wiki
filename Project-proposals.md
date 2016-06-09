@@ -20,4 +20,4 @@ Please write your name, your email and the three project names that you would li
 
 [Antonio Uva](https://github.com/mnicosia/anlpir-2016/tree/master/projects/antonio-uva.pdf) (antonio.uva@unitn.it)
 
-[Guido Vetere](https://github.com/mnicosia/anlpir-2016/wiki/Project-proposals) (gvetere@it.ibm.com)
+[Guido Vetere](https://github.com/mnicosia/anlpir-2016/blob/master/projects/UNiTN_Lesson_2016_1%20%28dragged%29-1.pdf) (gvetere@it.ibm.com)
